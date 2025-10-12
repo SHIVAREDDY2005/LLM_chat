@@ -52,17 +52,17 @@ Copy code
 python app.py
 Chat with the LLM-powered bot in the terminal or web interface (depending on your implementation).
 
-Contributing
+##Contributing
 Contributions are welcome! You can:
 
 Open issues for bugs or feature requests
 
 Submit pull requests for improvements
 
-License
+##License
 This project is licensed under the MIT License. See LICENSE for details.
 
-Acknowledgements
+##Acknowledgements
 OpenAI, HuggingFace, and other LLM providers
 
 Python libraries: requests, dotenv, etc.
