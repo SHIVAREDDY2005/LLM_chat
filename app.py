@@ -22,7 +22,7 @@ prompt=ChatPromptTemplate.from_messages(
 )
 
 st.title("your chatbot :")
-query=st.text_input("May I help to clear your thoughts:")
+query=st.text_input("May I help you to clear your Doubts:")
 
 #llm
 llm=ChatGroq(model="llama-3.3-70b-versatile")
@@ -48,4 +48,5 @@ outputparse=StrOutputParser()
 chain=prompt|llm|outputparse
 
 if query:
+
     st.write(chain.invoke({"question":query}))
