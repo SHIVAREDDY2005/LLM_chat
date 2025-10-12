@@ -51,7 +51,18 @@ bash
 Copy code
 python app.py
 Chat with the LLM-powered bot in the terminal or web interface (depending on your implementation).
+--
 
+## Features
+- Conversational AI using LLMs
+- Easy setup with Python
+- API integration support
+- Designed for local testing and experimentation
+- Extendable to RAG workflows
+
+---
+
+## Installation
 ##Contributing
 Contributions are welcome! You can:
 
