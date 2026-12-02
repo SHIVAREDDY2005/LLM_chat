@@ -28,7 +28,7 @@ query = st.text_input("May I help you clear your doubts?")
 
 # LLM
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="groq/openai/gpt-oss-20b",
     api_key=groq_api_key,
     temperature=0.7
 )
